@@ -44,7 +44,7 @@ LOG_CHAT_ID = int(os.getenv("LOG_CHAT_ID", "0")) or ADMIN_ID
 SUPPORT_CONTACT = os.getenv("SUPPORT_CONTACT", "").strip()
 
 DB_PATH = os.getenv("DB_PATH", "anon_bot.db")
-REVEAL_PRICE_STARS = int(os.getenv("REVEAL_PRICE_STARS", "100"))
+REVEAL_PRICE_STARS = int(os.getenv("REVEAL_PRICE_STARS", "10000"))
 THROTTLE_SECONDS = float(os.getenv("THROTTLE_SECONDS", "2.0"))
 UNREVEALED_TTL_DAYS = int(os.getenv("UNREVEALED_TTL_DAYS", "30"))
 
